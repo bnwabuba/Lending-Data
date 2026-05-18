@@ -1,5 +1,5 @@
 # 🏦 Loan Default Prediction System
-Loan default prediction using XGBoost - 70.9% ROC-AUC, $157M annual savings potential
+Analyzed 2.26 million Lending Club loans to predict defaults using XGBoost. Achieved 70.9% ROC-AUC with $157M annual savings potential. Complete with 10 visualizations and business recommendations.
 
 ## Predicting Credit Risk with Machine Learning
 
